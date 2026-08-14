@@ -19,6 +19,6 @@ flight at once without ever stepping on each other.
 - **Private by default** — everything in a local SQLite DB under `~/.destherai`.
   Offline-capable, sign-in optional, zero telemetry.
 
-Linux ships as a self-contained AppImage. macOS and Windows builds are on the way.
+Ships on Linux, Windows and silicon-based Mac.
 
 **→ [Full tour & download](https://www.desther.cz/desther-ai)**
